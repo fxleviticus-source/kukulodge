@@ -1,0 +1,186 @@
+{
+ "name": "Kuku Royal Lodge",
+ "domain": "YOUR-DOMAIN.com",
+ "town": "Ndola",
+ "area": "Kansenshi, Ndola",
+ "address": "Plot 578H Freedomway, off Mkuni Road, Kansenshi, Ndola",
+ "phone": "",
+ "wa": "",
+ "email": "",
+ "social": {
+  "facebook": "",
+  "instagram": ""
+ },
+ "checkin": "From 12:30 PM",
+ "checkout": "By 10:00 AM",
+ "tagline": "Comfort, calm and a royal welcome in Kansenshi, Ndola.",
+ "rates_note": "Rates are confirmed by the lodge when you enquire.",
+ "rooms": [
+  {
+   "name": "Economy Double",
+   "size": "30 m²",
+   "sleeps": "Sleeps 2",
+   "bed": "1 double bed",
+   "price": "Rate on request"
+  },
+  {
+   "name": "Executive Double",
+   "size": "45 m²",
+   "sleeps": "Sleeps 2",
+   "bed": "1 king or queen bed",
+   "price": "Rate on request"
+  }
+ ],
+ "in_room": [
+  "Air conditioning",
+  "32-inch TV",
+  "Minibar and fridge"
+ ],
+ "included": [
+  "Free continental breakfast",
+  "Free Wi-Fi",
+  "Free parking",
+  "24-hour front desk"
+ ],
+ "facilities": [
+  [
+   "fork",
+   "Restaurant & bar",
+   "On-site restaurant and bar for meals and drinks."
+  ],
+  [
+   "bed",
+   "Outdoor pool",
+   "An outdoor pool to cool off and unwind."
+  ],
+  [
+   "glass",
+   "Garden & barbecue",
+   "A garden with a barbecue grill for relaxed evenings."
+  ],
+  [
+   "wifi",
+   "Free Wi-Fi",
+   "Stay connected throughout the lodge."
+  ],
+  [
+   "car",
+   "Free parking",
+   "Free self-parking on site."
+  ],
+  [
+   "clock",
+   "24-hour front desk",
+   "Someone at reception, day and night."
+  ],
+  [
+   "pin",
+   "Meeting rooms",
+   "Space for small meetings and training."
+  ],
+  [
+   "car",
+   "Airport shuttle",
+   "Available on request, about USD 15 per person one way."
+  ],
+  [
+   "bed",
+   "Laundry & dry cleaning",
+   "Laundry and dry cleaning services."
+  ]
+ ],
+ "nearby": [
+  [
+   "Levy Mwanawasa Stadium",
+   "About 2 minutes by car"
+  ],
+  [
+   "Ndola Golf Course",
+   "About 4 minutes by car"
+  ],
+  [
+   "Copperbelt Museum",
+   "About 5 minutes by car"
+  ],
+  [
+   "Ndola Mosque",
+   "About 5 minutes by car"
+  ],
+  [
+   "Simon Mwansa Kapwepwe International Airport",
+   "About 18 minutes by car"
+  ]
+ ],
+ "images": {
+  "sunrise": {
+   "id": "photo-1723270868972-fed4b06feae4",
+   "alt": "Sunrise over the African savanna",
+   "by": "Udara Karunarathna",
+   "h": "itsmepodda",
+   "tag": "Places"
+  },
+  "acacia": {
+   "id": "photo-1756475471671-48813cf5ea5b",
+   "alt": "Acacia tree silhouetted against an African sky",
+   "by": "Catherine Merlin",
+   "h": "camerlin",
+   "tag": "Places"
+  },
+  "room": {
+   "id": "photo-1744534637336-6110864236fc",
+   "alt": "A made bed with white linen in a modern hotel room",
+   "by": "Markus Winkler",
+   "h": "markuswinkler",
+   "tag": "Rooms"
+  },
+  "pool1": {
+   "id": "photo-1757889692998-d851b95f912e",
+   "alt": "Hotel pool area with palm trees",
+   "by": "Ryan Waldman",
+   "h": "rwaldman93",
+   "tag": "Rooms"
+  },
+  "pool2": {
+   "id": "photo-1618681850501-6e1aae4f916f",
+   "alt": "Swimming pool surrounded by palm trees",
+   "by": "Cory Bjork",
+   "h": "corybjork",
+   "tag": "Rooms"
+  },
+  "garden": {
+   "id": "photo-1737991959098-abdff2d5bb7a",
+   "alt": "A table set for a meal in a garden",
+   "by": "Paulina S.",
+   "h": "pollypommes",
+   "tag": "Dining"
+  },
+  "food": {
+   "id": "photo-1560963859-6f618d786177",
+   "alt": "Cooked meat with rice served on a white plate",
+   "by": "Karl Janisse",
+   "h": "karl_janisse",
+   "tag": "Dining"
+  },
+  "events": {
+   "id": "photo-1758810744028-689670b0877c",
+   "alt": "Outdoor tables set for a festive gathering with flowers",
+   "by": "Bruno Ngarukiye",
+   "h": "itsbrunoagain",
+   "tag": "Events"
+  },
+  "conf": {
+   "id": "photo-1637665599155-abfcf9fc3f78",
+   "alt": "Conference room with desks and chairs",
+   "by": "Craig Lovelidge",
+   "h": "craigology",
+   "tag": "Events"
+  },
+  "car": {
+   "id": "photo-1735423366959-c875a84a5a10",
+   "alt": "A safari vehicle on a dirt road",
+   "by": "Collins Lesulie",
+   "h": "clesulie",
+   "tag": "Places"
+  }
+ }
+}
